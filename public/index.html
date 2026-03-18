@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Panel</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="logo">EP</div>
+          <div>
+            <div class="title">Email Spoof</div>
+            <div class="subtitle">Send an email with a custom sender address.</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="single">
+        <section class="card">
+          <div class="cardHeader">
+            <h2>Email Spoof</h2>
+            <div class="muted">Send an email with a custom sender address.</div>
+          </div>
+
+          <form id="headerForm" class="form">
+            <label class="field">
+              <span class="label">License Key</span>
+              <div class="inputWithBtn">
+                <input
+                  id="licenseKeyInput"
+                  name="licenseKey"
+                  type="password"
+                  placeholder="Enter your license key"
+                  autocomplete="off"
+                />
+                <button id="toggleLicenseBtn" class="iconBtn" type="button" aria-label="Show or hide license key">
+                  Show
+                </button>
+              </div>
+            </label>
+
+            <label class="field">
+              <span class="label">Sender Name <span class="muted">(Optional)</span></span>
+              <input name="senderName" type="text" placeholder="e.g. John Doe" />
+            </label>
+
+            <label class="field">
+              <span class="label">Sender Email</span>
+              <input name="from" type="email" placeholder="e.g. john.doe@gmail.com" required />
+            </label>
+
+            <label class="field">
+              <span class="label">Recipient Email</span>
+              <input name="to" type="email" placeholder="e.g. jane.doe@gmail.com" required />
+            </label>
+
+            <label class="field">
+              <span class="label">Reply-To Email <span class="muted">(Optional)</span></span>
+              <input name="replyMail" type="email" placeholder="e.g. support@yourdomain.com" />
+            </label>
+
+            <label class="field">
+              <span class="label">Subject</span>
+              <input name="subject" type="text" placeholder="Enter the subject of the email" />
+            </label>
+
+            <label class="field">
+              <span class="label">Message <span class="muted">(HTML Supported)</span></span>
+              <textarea name="message" rows="8" placeholder="Type your message here…"></textarea>
+            </label>
+
+            <label class="field">
+              <span class="label">Attachment <span class="muted">(Optional)</span></span>
+              <input name="attachment" type="file" />
+            </label>
+
+            <div class="row right">
+              <button class="btn primary" type="submit">Send Email</button>
+            </div>
+          </form>
+
+          <div id="previewError" class="error hidden"></div>
+          <pre id="previewOut" class="pre hidden"></pre>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+

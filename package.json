@@ -1,0 +1,16 @@
+{
+  "name": "email-sender-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Email spoof sender panel",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
+
